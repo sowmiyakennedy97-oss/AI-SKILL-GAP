@@ -52,9 +52,3 @@ function Dashboard({ analysisResult }: DashboardProps) {
 }
 
 export default Dashboard
-
-    </section>
-  )
-}
-
-export default Dashboard

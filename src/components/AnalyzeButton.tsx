@@ -1,17 +1,15 @@
+
 import "./AnalyzeButton.css"
+
 type AnalyzeButtonProps = {
   resume: File | null
   jobDescription: string
-  setResume: React.Dispatch<React.SetStateAction<File | null>>
-  setJobDescription: React.Dispatch<React.SetStateAction<string>>
   setAnalysisResult: React.Dispatch<React.SetStateAction<any>>
 }
 
 function AnalyzeButton({
   resume,
   jobDescription,
-  setResume,
-  setJobDescription,
   setAnalysisResult,
 }: AnalyzeButtonProps) {
 
@@ -49,22 +47,21 @@ function AnalyzeButton({
 
     } catch (error) {
       console.error("Analysis failed:", error)
-
       alert("Failed to connect to the backend")
     }
   }
 
   return (
-  <div className="analyze-button-container">
-    <button
-      className="analyze-button"
-      onClick={handleAnalyze}
-    >
-      Analyze Resume
-      <span>→</span>
-    </button>
-  </div>
-)
+    <div className="analyze-button-container">
+      <button
+        className="analyze-button"
+        onClick={handleAnalyze}
+      >
+        Analyze Resume
+        <span>→</span>
+      </button>
+    </div>
+  )
 }
 
 export default AnalyzeButton

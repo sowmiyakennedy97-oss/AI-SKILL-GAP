@@ -42,13 +42,11 @@ function App() {
       </div>
 
       {/* Analyze Button */}
-      <AnalyzeButton
-        resume={resume}
-        jobDescription={jobDescription}
-        setResume={setResume}
-        setJobDescription={setJobDescription}
-        setAnalysisResult={setAnalysisResult}
-      />
+   <AnalyzeButton
+  resume={resume}
+  jobDescription={jobDescription}
+  setAnalysisResult={setAnalysisResult}
+/>
 
       
 

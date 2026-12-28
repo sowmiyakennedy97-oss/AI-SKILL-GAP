@@ -1,0 +1,116 @@
+
+/* Job Description Card */
+.job-description-card {
+  width: 100%;
+  min-height: 380px;
+  padding: 40px 30px;
+
+  display: flex;
+  flex-direction: column;
+
+  background: #ffffff;
+  border: 1px solid #e9def6;
+  border-radius: 22px;
+
+  box-shadow: 0 5px 25px rgba(112, 69, 184, 0.06);
+
+  transition: all 0.3s ease;
+}
+
+.job-description-card:hover {
+  border-color: #b99cde;
+  box-shadow: 0 10px 30px rgba(112, 69, 184, 0.12);
+}
+
+/* Icon */
+.jd-icon {
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 20px;
+
+  border-radius: 16px;
+
+  background: #f2eafa;
+  border: 1px solid #e4d5f5;
+
+  color: #7045b8;
+  font-size: 25px;
+}
+
+/* Heading */
+.job-description-card h2 {
+  margin: 0 0 10px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #30205c;
+}
+
+/* Description */
+.jd-description {
+  margin: 0 0 20px;
+
+  color: #716b80;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+/* Textarea */
+.jd-textarea {
+  width: 100%;
+  flex: 1;
+  min-height: 190px;
+
+  resize: vertical;
+
+  padding: 16px;
+
+  border-radius: 14px;
+
+  border: 1px solid #e5d9f2;
+
+  background: #faf8fd;
+
+  color: #30205c;
+
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.6;
+
+  outline: none;
+
+  transition: all 0.3s ease;
+}
+
+.jd-textarea::placeholder {
+  color: #a49aaf;
+}
+
+.jd-textarea:focus {
+  background: #ffffff;
+  border-color: #9164cf;
+
+  box-shadow: 0 0 0 3px rgba(112, 69, 184, 0.10);
+}
+
+/* Footer */
+.jd-footer {
+  display: flex;
+  justify-content: space-between;
+
+  margin-top: 12px;
+
+  color: #91879e;
+  font-size: 12px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .job-description-card {
+    padding: 30px 22px;
+  }
+}

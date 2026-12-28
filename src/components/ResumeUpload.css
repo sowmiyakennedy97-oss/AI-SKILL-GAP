@@ -1,0 +1,171 @@
+
+/* Resume Upload Card */
+.resume-upload-card {
+  width: 100%;
+  max-width: none;
+  min-height: 380px;
+  margin: 0;
+  padding: 40px 30px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  background: #ffffff;
+  border: 1.5px dashed #b99cde;
+  border-radius: 22px;
+
+  box-shadow: 0 5px 25px rgba(112, 69, 184, 0.06);
+
+  transition: all 0.3s ease;
+}
+
+.resume-upload-card:hover {
+  border-color: #7045b8;
+  background: #fdfbff;
+
+  box-shadow: 0 10px 30px rgba(112, 69, 184, 0.12);
+  transform: translateY(-3px);
+}
+
+/* Upload Icon */
+.upload-icon {
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 20px;
+
+  border-radius: 16px;
+
+  background: #f2eafa;
+  border: 1px solid #e4d5f5;
+
+  color: #7045b8;
+  font-size: 28px;
+}
+
+/* Heading */
+.resume-upload-card h2 {
+  margin: 0 0 10px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #30205c;
+}
+
+/* Description */
+.upload-description {
+  max-width: 420px;
+  margin: 0 0 10px;
+
+  color: #716b80;
+  line-height: 1.6;
+}
+
+/* Supported Formats */
+.upload-formats {
+  margin: 0 0 25px;
+
+  color: #9991a8;
+  font-size: 13px;
+}
+
+/* Choose File Button */
+.choose-file-button {
+  padding: 12px 24px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #7045b8,
+    #9164cf
+  );
+
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.choose-file-button:hover {
+  background: linear-gradient(
+    135deg,
+    #5d35a0,
+    #7e50bd
+  );
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 20px rgba(112, 69, 184, 0.22);
+}
+
+/* Selected File */
+.selected-file {
+  width: 100%;
+  max-width: 420px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-top: 25px;
+  padding: 14px 16px;
+
+  text-align: left;
+
+  border-radius: 14px;
+
+  background: #f7f3fc;
+  border: 1px solid #e9def6;
+}
+
+.file-check {
+  width: 34px;
+  height: 34px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px;
+
+  background: #eadff7;
+  color: #7045b8;
+
+  font-weight: bold;
+}
+
+.selected-file-info {
+  min-width: 0;
+}
+
+.selected-file strong {
+  display: block;
+
+  color: #30205c;
+  font-size: 14px;
+
+  word-break: break-word;
+}
+
+.selected-file span {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #8b8299;
+  font-size: 12px;
+}

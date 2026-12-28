@@ -1,3 +1,4 @@
+
 import StatsCard from "./statscard"
 
 type DashboardProps = {
@@ -6,15 +7,15 @@ type DashboardProps = {
 
 function Dashboard({ analysisResult }: DashboardProps) {
   const matchedSkills =
-  analysisResult.matched_required.length +
-  analysisResult.matched_preferred.length
+    analysisResult.matched_required.length +
+    analysisResult.matched_preferred.length
 
-const missingSkills =
-  analysisResult.missing_required.length +
-  analysisResult.missing_preferred.length
+  const missingSkills =
+    analysisResult.missing_required.length +
+    analysisResult.missing_preferred.length
 
-const matchScore = analysisResult.match_score
-const atsScore = analysisResult.ats_score
+  const matchScore = analysisResult.match_score
+  const atsScore = analysisResult.ats_score
 
   return (
     <section className="dashboard">
@@ -51,7 +52,7 @@ const atsScore = analysisResult.ats_score
 }
 
 export default Dashboard
-      </div>
+
     </section>
   )
 }

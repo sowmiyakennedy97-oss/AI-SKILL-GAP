@@ -1,4 +1,4 @@
-import StatsCard from "./StatsCard"
+import StatsCard from "./statscard"
 
 type DashboardProps = {
   analysisResult: any
@@ -45,6 +45,12 @@ const atsScore = analysisResult.ats_score
           title="ATS Compatibility"
           value={atsScore}
         />
+      </div>
+    </section>
+  )
+}
+
+export default Dashboard
       </div>
     </section>
   )
